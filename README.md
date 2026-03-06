@@ -36,8 +36,6 @@ DryFlip pulls real-time price data from DexScreener and the respective DEXes, en
 3. Once installed, the DryFlip icon will appear in your browser toolbar.
 4. Click the icon to initialize your virtual portfolio and start paper trading.
 
-*Note: If the extension is not yet available in the Chrome Web Store, you can sideload it for development purposes by cloning this repository and loading it unpacked in Chrome's extensions page (chrome://extensions/).*
-
 ## Usage
 
 - **Getting Started**: After installation, open the extension popup to set your virtual balance (e.g., $10,000 in simulated funds).
